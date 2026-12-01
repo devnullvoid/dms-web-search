@@ -3,6 +3,7 @@ import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
 import qs.Services
+import qs.DCommon.Widgets
 import "DDGSyncHelper.js" as DDGSync
 
 PluginSettings {
@@ -186,7 +187,7 @@ PluginSettings {
             width: parent.width
             spacing: Theme.spacingS
 
-            DankTextField {
+            DTextField {
                 id: triggerField
                 width: parent.width - saveTriggerButton.width - Theme.spacingS
                 text: triggerSetting.value
@@ -200,7 +201,7 @@ PluginSettings {
                 }
             }
 
-            DankButton {
+            DButton {
                 id: saveTriggerButton
                 anchors.verticalCenter: triggerField.verticalCenter
                 text: "Save"
@@ -254,7 +255,7 @@ PluginSettings {
             width: parent.width
             spacing: Theme.spacingM
 
-            DankButton {
+            DButton {
                 text: root.isSyncing ? "Syncing..." : "Sync Now"
                 iconName: "sync"
                 enabled: !root.isSyncing
@@ -326,7 +327,7 @@ PluginSettings {
                         color: Theme.surfaceVariantText
                     }
 
-                    DankTextField {
+                    DTextField {
                         id: idField
                         width: parent.width
                         placeholderText: "e.g., myengine"
@@ -348,7 +349,7 @@ PluginSettings {
                         color: Theme.surfaceVariantText
                     }
 
-                    DankTextField {
+                    DTextField {
                         id: nameField
                         width: parent.width
                         placeholderText: "e.g., My Engine"
@@ -376,7 +377,7 @@ PluginSettings {
                         color: Theme.surfaceVariantText
                     }
 
-                    DankTextField {
+                    DTextField {
                         id: iconField
                         width: parent.width
                         placeholderText: "e.g., unicode:🔍"
@@ -407,7 +408,7 @@ PluginSettings {
                         color: Theme.surfaceVariantText
                     }
 
-                    DankTextField {
+                    DTextField {
                         id: urlField
                         width: parent.width
                         placeholderText: "e.g., https://example.com/search?q=%s"
@@ -439,7 +440,7 @@ PluginSettings {
                     color: Theme.surfaceVariantText
                 }
 
-                DankTextField {
+                DTextField {
                     id: keywordsField
                     width: parent.width
                     placeholderText: "e.g., my,engine,search"
@@ -462,7 +463,7 @@ PluginSettings {
             Row {
                 spacing: Theme.spacingM
 
-                DankButton {
+                DButton {
                     id: addButton
                     text: root.editingIndex === -1 ? "Create Engine" : "Update Engine"
                     iconName: root.editingIndex === -1 ? "add" : "save"
@@ -511,7 +512,7 @@ PluginSettings {
                     }
                 }
 
-                DankButton {
+                DButton {
                     text: "Cancel"
                     iconName: "close"
                     visible: root.editingIndex !== -1
@@ -580,7 +581,7 @@ PluginSettings {
                                 anchors.verticalCenter: parent.verticalCenter
                                 visible: false // Workaround for DankMaterialShell bug with unicode/material icons
 
-                                DankIcon {
+                                DIcon {
                                     anchors.centerIn: parent
                                     name: model.icon || "unicode:🔍"
                                     size: Theme.iconSize
@@ -637,7 +638,7 @@ PluginSettings {
                                 radius: 16
                                 color: editArea.containsMouse ? Theme.primary : "transparent"
 
-                                DankIcon {
+                                DIcon {
                                     anchors.centerIn: parent
                                     name: "edit"
                                     size: 16
@@ -670,7 +671,7 @@ PluginSettings {
                                 radius: 16
                                 color: deleteArea.containsMouse ? Theme.error : "transparent"
 
-                                DankIcon {
+                                DIcon {
                                     anchors.centerIn: parent
                                     name: "delete"
                                     size: 16

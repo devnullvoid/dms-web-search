@@ -2,7 +2,7 @@
   "id": "webSearch",
   "name": "Web Search",
   "description": "Search the web with custom search engines",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "requires_dms": ">=2.0.0",
   "author": "devnullvoid",
   "icon": "search",

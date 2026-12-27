@@ -87,6 +87,13 @@ QtObject {
             keywords: ["ebay", "shop", "shopping", "auction"]
         },
         {
+            id: "priceinfo",
+            name: "PriceInfo Europe",
+            icon: "material:compare_arrows",
+            url: "https://priceinfo.eu/search?q=%s",
+            keywords: ["priceinfo"]
+        },
+        {
             id: "maps",
             name: "Google Maps",
             icon: "material:map",

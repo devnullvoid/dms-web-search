@@ -105,6 +105,7 @@ When multiple engines share the matched keyword, they are grouped at the top of 
 
 - **Amazon** - Keywords: `amazon`, `shop`, `shopping`
 - **eBay** - Keywords: `ebay`, `shop`, `shopping`, `auction`
+- **[PriceInfo Europe](https://priceinfo.eu/)** - Compare offers from European shops by product name, model, or barcode. Try `@ priceinfo Sony WH-CH520`.
 
 ### Utilities
 
